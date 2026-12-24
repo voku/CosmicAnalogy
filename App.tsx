@@ -313,7 +313,7 @@ const App: React.FC = () => {
             COSMIC_ANALOGY
           </h1>
           <p
-            className="text-[10px] sm:text-xs font-mono uppercase tracking-[0.2em] bg-slate-900/80 backdrop-blur-md inline-block px-2 py-1 rounded border mt-1 transition-all duration-500"
+            className="text-[10px] sm:text-xs font-mono uppercase tracking-[0.2em] bg-slate-900/80 backdrop-blur-md inline-block px-2 py-1 rounded-sm border mt-1 transition-all duration-500"
             style={{ color: current.color, borderColor: `${current.color}50` }}
           >
             {mode === 'storage' ? 'Data Size → Space Dimensions' : 'Computer Latency → Space Distances'}
@@ -333,7 +333,7 @@ const App: React.FC = () => {
 
       {/* ── Mode Toggle ─────────────────────────── */}
       <div className="relative z-10 flex justify-center px-4 pt-2 pb-1">
-        <div className="inline-flex rounded-xl border border-slate-700/60 bg-slate-900/80 backdrop-blur-sm p-1 gap-1">
+        <div className="inline-flex rounded-xl border border-slate-700/60 bg-slate-900/80 backdrop-blur-xs p-1 gap-1">
           {([
             { key: 'storage' as Mode, label: 'Storage Size', icon: <Database className="w-3.5 h-3.5" /> },
             { key: 'speed' as Mode,   label: 'Computer Speed', icon: <Gauge className="w-3.5 h-3.5" /> },
@@ -392,7 +392,7 @@ const App: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.4, ease: 'easeOut' }}
-            className="relative overflow-hidden rounded-2xl border bg-slate-950/60 backdrop-blur-sm mx-auto max-w-4xl"
+            className="relative overflow-hidden rounded-2xl border bg-slate-950/60 backdrop-blur-xs mx-auto max-w-4xl"
             style={{ borderColor: `${current.color}30`, boxShadow: `0 0 60px ${current.color}15` }}
           >
             <div
@@ -492,7 +492,7 @@ const App: React.FC = () => {
             {realisticScale && (
               <div className="absolute top-3 left-3">
                 <span
-                  className="text-[9px] font-mono px-2 py-1 rounded border tracking-wider"
+                  className="text-[9px] font-mono px-2 py-1 rounded-sm border tracking-wider"
                   style={{ color: current.color, borderColor: `${current.color}40`, backgroundColor: `${current.color}10` }}
                 >
                   ∛ VOLUME SCALE
@@ -502,7 +502,7 @@ const App: React.FC = () => {
 
             {/* Zoom indicator */}
             <div className="absolute bottom-3 right-3">
-              <span className="text-[10px] font-mono text-slate-500 bg-slate-900/70 px-2 py-1 rounded border border-slate-700/60">
+              <span className="text-[10px] font-mono text-slate-500 bg-slate-900/70 px-2 py-1 rounded-sm border border-slate-700/60">
                 {zoomLevel}×
               </span>
             </div>
@@ -519,7 +519,7 @@ const App: React.FC = () => {
               transition={{ duration: 0.35 }}
               className="overflow-hidden mt-4 mx-auto max-w-4xl"
             >
-              <div className="rounded-2xl border border-slate-700/60 bg-slate-950/70 backdrop-blur-sm p-5 sm:p-7">
+              <div className="rounded-2xl border border-slate-700/60 bg-slate-950/70 backdrop-blur-xs p-5 sm:p-7">
                 <h3 className="text-xs font-mono uppercase tracking-widest text-slate-400 mb-5 flex items-center gap-2">
                   <MapIcon className="w-4 h-4" />
                   {mode === 'storage'
@@ -626,7 +626,7 @@ const App: React.FC = () => {
                   animate={{ opacity: 1, x: 0 }}
                   exit={{ opacity: 0, x: -20 }}
                   transition={{ duration: 0.3 }}
-                  className="rounded-2xl border bg-slate-950/70 backdrop-blur-sm p-5 sm:p-7"
+                  className="rounded-2xl border bg-slate-950/70 backdrop-blur-xs p-5 sm:p-7"
                   style={{ borderColor: `${current.color}40` }}
                 >
                   <div className="flex items-start gap-4">
